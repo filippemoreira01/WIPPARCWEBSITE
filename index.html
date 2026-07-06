@@ -1,0 +1,903 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PARC Autódromo · Um bairro. Todos os ritmos. | BAIRRU</title>
+  <meta name="description" content="O PARC Autódromo é um bairro planejado na Grande Curitiba com urbanismo de Jaime Lerner: natureza, bem-estar, trabalho, inovação e moradia em um único ecossistema. Uma realização BAIRRU.">
+  <meta name="theme-color" content="#1D1E1C">
+
+  <!-- Open Graph / SEO social -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="PARC Autódromo · Um bairro. Todos os ritmos.">
+  <meta property="og:description" content="O bairro mais sustentável do mundo, na Grande Curitiba. Urbanismo por Jaime Lerner. Uma realização BAIRRU.">
+  <meta property="og:image" content="img/BAIB1_KV01.jpg">
+  <meta property="og:locale" content="pt_BR">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Preload das fontes críticas (display + workhorse) -->
+  <link rel="preload" href="fonts/Biennale_Light.otf" as="font" type="font/otf" crossorigin>
+  <link rel="preload" href="fonts/NeueHaasDisplayRoman.ttf" as="font" type="font/ttf" crossorigin>
+
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#home">Pular para o conteúdo</a>
+
+  <!-- ============================================================
+       NAVEGAÇÃO  (sticky · âncoras · pronta p/ virar multipágina:
+       trocar cada href="#x" por href="/x" no futuro)
+       ============================================================ -->
+  <header class="nav" data-nav>
+    <a class="nav__logo" href="#home" aria-label="PARC — página inicial">
+      <svg viewBox="0 0 210.1 40" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true">
+        <path d="M4.09,24.66v15.34H0S0,0,0,0h31.19c8.64,0,11.93,3.92,11.93,9.66v5.34c0,5.74-3.3,9.66-11.93,9.66H4.09ZM39.03,9.66c0-4.37-2.95-6.42-9.66-6.42H4.09s0,18.18,0,18.18h25.28c6.7,0,9.66-2.05,9.66-6.36v-5.4Z"/>
+        <path d="M97.95,40L74.82,4.26l-23.41,35.74h-4.49S73.35,0,73.35,0h2.95s26.25,40,26.25,40h-4.6Z"/>
+        <path d="M152.37,40l-10.28-18.01h-25.06s0,18.01,0,18.01h-4.09s0-40,0-40h32.33c8.64,0,11.93,3.92,11.93,9.66v2.67c0,6.02-3.86,9.43-10.8,9.6l10.34,18.07h-4.38ZM153.11,9.66c0-3.92-2.27-6.42-7.84-6.42h-28.24s0,15.51,0,15.51h28.24c5.57,0,7.84-2.5,7.84-6.36v-2.73Z"/>
+        <path d="M191.37,40c-19.6,0-24.27-9.94-24.27-20C167.1,10.23,171.58,0,191.37,0h18.73v3.24h-18.73c-17.22,0-20.63,9.54-20.63,16.68,0,6.85,3.4,16.84,20.63,16.84h18.73v3.24h-18.73Z"/>
+      </svg>
+    </a>
+
+    <nav aria-label="Navegação principal">
+      <ul class="nav__list" id="nav-menu">
+        <li><a class="nav__link" href="#home">Home</a></li>
+        <li><a class="nav__link" href="#parc">PARC</a></li>
+        <li><a class="nav__link" href="#terrenos">Terrenos</a></li>
+        <li><a class="nav__link" href="#casas">Casas</a></li>
+        <li><a class="nav__link" href="#b1">B1 — NÓS</a></li>
+        <li><a class="nav__link" href="#bairru">BAIRRU</a></li>
+        <li><a class="nav__link" href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+
+    <button class="nav__toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav-menu">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+
+  <!-- ============================================================
+       CAPÍTULO 1 · HOME
+       ============================================================ -->
+  <section id="home" aria-label="Home">
+
+    <!-- 1.1 HERO -->
+    <div class="hero" data-hero-top>
+      <div class="hero__media">
+        <!-- TROCAR: slot de vídeo "Filme Produto". Inserir <source> do mp4 quando disponível. -->
+        <video class="video-bg" poster="img/BAIAP_86.jpg" autoplay muted loop playsinline
+               data-slot="hero-home-video" data-parallax aria-hidden="true">
+          <!-- <source src="video/filme-produto.mp4" type="video/mp4"> -->
+        </video>
+      </div>
+      <div class="hero__scrim"></div>
+      <div class="container hero__inner">
+        <p class="eyebrow hero__eyebrow reveal">PARC Autódromo · Grande Curitiba</p>
+        <h1 class="hero__title reveal" data-delay="1">Um bairro.<br>Todos os ritmos.</h1>
+        <p class="hero__sub reveal" data-delay="2">O bairro mais sustentável do mundo: um novo modelo de cidade pensado para integrar natureza, bem-estar, trabalho, inovação e moradia em um único lugar.</p>
+        <p class="hero__copy reveal" data-delay="3">O PARC Autódromo nasce para redefinir a forma como a Grande Curitiba cresce e se desenvolve. Mais do que um empreendimento imobiliário, o projeto propõe uma nova forma de viver a cidade: conectada, sustentável, humana e preparada para o futuro. Desenvolvido pela BAIRRU, o PARC transforma uma área histórica em um bairro planejado capaz de reunir diferentes experiências urbanas em um único ecossistema.</p>
+        <div class="hero__cta reveal" data-delay="3">
+          <a class="btn btn--primary" href="#parc">Conheça o PARC <span class="btn__arrow" aria-hidden="true">→</span></a>
+        </div>
+      </div>
+      <span class="hero__scroll" aria-hidden="true">Role</span>
+    </div>
+
+    <!-- 1.2 UMA NOVA CENTRALIDADE -->
+    <div class="section">
+      <div class="container grid12 split">
+        <div class="split__text reveal">
+          <p class="eyebrow">Visão</p>
+          <h2 class="block__headline">Uma nova centralidade para a Grande Curitiba.</h2>
+          <p class="block__sub">O futuro da cidade começou a ser planejado muito antes de ser construído.</p>
+          <p class="block__copy">Antes mesmo de o mercado reconhecer o potencial da região, a BAIRRU enxergou a oportunidade de criar uma nova centralidade urbana. A partir dessa visão nasceu um plano capaz de integrar desenvolvimento econômico, qualidade de vida e sustentabilidade em uma escala inédita para o Paraná. Hoje, essa visão começa a ganhar forma em um projeto que já influencia a maneira como a região projeta seu futuro.</p>
+        </div>
+        <div class="split__media reveal" data-delay="1">
+          <figure class="media-frame media-frame--wide">
+            <picture>
+              <source type="image/webp" srcset="img/Mapa_Masterplan-800.webp 800w, img/Mapa_Masterplan.webp 1600w" sizes="(max-width:860px) 100vw, 55vw">
+              <img src="img/Mapa_Masterplan.jpg" srcset="img/Mapa_Masterplan-800.jpg 800w, img/Mapa_Masterplan.jpg 1600w" sizes="(max-width:860px) 100vw, 55vw" width="1372" height="896" loading="lazy" data-fallback alt="Mapa ilustrado do masterplan do PARC, mostrando distritos, parques e vias.">
+            </picture>
+          </figure>
+        </div>
+      </div>
+    </div>
+
+    <!-- 1.3 INSPIRADO POR JAIME LERNER -->
+    <div class="section section--sand">
+      <div class="container grid12 split split--rev">
+        <div class="split__text reveal">
+          <p class="eyebrow">Autoria</p>
+          <h2 class="block__headline">Projeto urbanístico por Jaime Lerner.</h2>
+          <p class="block__copy">Arquiteto e urbanista internacionalmente reconhecido, condecorado com o Prêmio Máximo da ONU para o Meio Ambiente e eleito o 2º urbanista mais influente do mundo pela respeitada publicação Planetizen. O projeto do PARC valoriza os espaços públicos, a convivência, a mobilidade inteligente e a presença da natureza como elementos fundamentais para a construção de uma cidade melhor.</p>
+          <figure class="signature">
+            <img src="img/Jaime_Lerner_assinatura.jpg" width="504" height="336" loading="lazy" data-fallback alt="Assinatura de Jaime Lerner.">
+          </figure>
+        </div>
+        <div class="split__media reveal" data-delay="1">
+          <figure class="media-frame media-frame--wide">
+            <picture>
+              <source type="image/webp" srcset="img/Fotografia_Jaime_Lerner-800.webp 800w, img/Fotografia_Jaime_Lerner.webp 1600w" sizes="(max-width:860px) 100vw, 55vw">
+              <img src="img/Fotografia_Jaime_Lerner.jpg" srcset="img/Fotografia_Jaime_Lerner-800.jpg 800w, img/Fotografia_Jaime_Lerner.jpg 1600w" sizes="(max-width:860px) 100vw, 55vw" width="1456" height="840" loading="lazy" data-fallback alt="Retrato ilustrado do arquiteto e urbanista Jaime Lerner.">
+            </picture>
+          </figure>
+        </div>
+      </div>
+    </div>
+
+    <!-- 1.4 EXPLORE O PARC (galeria Padrão B · grade com fade-in) -->
+    <div class="section">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">Explore o PARC</p>
+          <h2 class="block__headline">Conheça os capítulos que compõem essa transformação.</h2>
+          <p class="block__sub">Do masterplan aos produtos, descubra como o PARC está ganhando forma.</p>
+        </div>
+
+        <div class="gallery--grid" aria-label="Galeria: capítulos do PARC">
+          <figure class="tile reveal">
+            <picture><source type="image/webp" srcset="img/BAIAP_86-800.webp 800w, img/BAIAP_86.webp 1600w" sizes="(max-width:768px) 100vw, (max-width:1024px) 50vw, 33vw">
+              <img src="img/BAIAP_86.jpg" srcset="img/BAIAP_86-800.jpg 800w, img/BAIAP_86.jpg 1600w" sizes="(max-width:768px) 100vw, (max-width:1024px) 50vw, 33vw" width="1288" height="952" loading="lazy" data-fallback alt="Vista do bairro planejado do PARC com áreas verdes e edifícios."></picture>
+            <figcaption class="tile__cap">Masterplan</figcaption>
+          </figure>
+          <figure class="tile reveal" data-delay="1">
+            <picture><source type="image/webp" srcset="img/CAPIVARA_IA-800.webp 800w, img/CAPIVARA_IA.webp 1600w" sizes="(max-width:768px) 100vw, (max-width:1024px) 50vw, 33vw">
+              <img src="img/CAPIVARA_IA.jpg" srcset="img/CAPIVARA_IA-800.jpg 800w, img/CAPIVARA_IA.jpg 1600w" sizes="(max-width:768px) 100vw, (max-width:1024px) 50vw, 33vw" width="1456" height="840" loading="lazy" data-fallback alt="Ilustração de uma capivara em uma praça urbana do PARC."></picture>
+            <figcaption class="tile__cap">Natureza no cotidiano</figcaption>
+          </figure>
+          <figure class="tile reveal" data-delay="2">
+            <picture><source type="image/webp" srcset="img/CRIANCAS_IA-800.webp 800w, img/CRIANCAS_IA.webp 1600w" sizes="(max-width:768px) 100vw, (max-width:1024px) 50vw, 33vw">
+              <img src="img/CRIANCAS_IA.jpg" srcset="img/CRIANCAS_IA-800.jpg 800w, img/CRIANCAS_IA.jpg 1600w" sizes="(max-width:768px) 100vw, (max-width:1024px) 50vw, 33vw" width="1456" height="840" loading="lazy" data-fallback alt="Ilustração de crianças brincando em área verde do bairro."></picture>
+            <figcaption class="tile__cap">Cidade para pessoas</figcaption>
+          </figure>
+          <figure class="tile reveal">
+            <picture><source type="image/webp" srcset="img/BAIAP_29-800.webp 800w, img/BAIAP_29.webp 1600w" sizes="(max-width:768px) 100vw, (max-width:1024px) 50vw, 33vw">
+              <img src="img/BAIAP_29.jpg" srcset="img/BAIAP_29-800.jpg 800w, img/BAIAP_29.jpg 1600w" sizes="(max-width:768px) 100vw, (max-width:1024px) 50vw, 33vw" width="1568" height="784" loading="lazy" data-fallback alt="Render de espaço público com vegetação e fachadas ativas."></picture>
+            <figcaption class="tile__cap">Espaços públicos</figcaption>
+          </figure>
+          <figure class="tile reveal" data-delay="1">
+            <picture><source type="image/webp" srcset="img/CICLISTA_IA-800.webp 800w, img/CICLISTA_IA.webp 1600w" sizes="(max-width:768px) 100vw, (max-width:1024px) 50vw, 33vw">
+              <img src="img/CICLISTA_IA.jpg" srcset="img/CICLISTA_IA-800.jpg 800w, img/CICLISTA_IA.jpg 1600w" sizes="(max-width:768px) 100vw, (max-width:1024px) 50vw, 33vw" width="1456" height="840" loading="lazy" data-fallback alt="Ilustração de ciclista percorrendo a malha do PARC."></picture>
+            <figcaption class="tile__cap">Mobilidade inteligente</figcaption>
+          </figure>
+          <figure class="tile reveal" data-delay="2">
+            <picture><source type="image/webp" srcset="img/BAIAP_87-800.webp 800w, img/BAIAP_87.webp 1600w" sizes="(max-width:768px) 100vw, (max-width:1024px) 50vw, 33vw">
+              <img src="img/BAIAP_87.jpg" srcset="img/BAIAP_87-800.jpg 800w, img/BAIAP_87.jpg 1600w" sizes="(max-width:768px) 100vw, (max-width:1024px) 50vw, 33vw" width="1568" height="756" loading="lazy" data-fallback alt="Render aéreo do PARC integrado à paisagem."></picture>
+            <figcaption class="tile__cap">Produtos</figcaption>
+          </figure>
+        </div>
+
+        <!-- 3 destaques -->
+        <div class="highlights mt-4">
+          <div class="reveal">
+            <h3 class="highlight__title">Cidade para pessoas</h3>
+            <p class="highlight__text">Uma cidade que pulsa no ritmo das pessoas, onde cada esquina convida a viver, morar e criar memórias.</p>
+          </div>
+          <div class="reveal" data-delay="1">
+            <h3 class="highlight__title">Modelo de sustentabilidade urbana</h3>
+            <p class="highlight__text">Um bairro resiliente que cuida do presente se conectando com o futuro.</p>
+            <img src="img/Selo_LEED.jpg" width="560" height="560" loading="lazy" data-fallback alt="Selo LEED de certificação de sustentabilidade." style="width:74px;height:auto;margin-top:1rem;">
+          </div>
+          <div class="reveal" data-delay="2">
+            <h3 class="highlight__title">Segurança em camadas</h3>
+            <p class="highlight__text">Eletronicamente fechado, com múltiplas camadas de segurança.</p>
+          </div>
+        </div>
+
+        <div class="mt-4 reveal">
+          <a class="btn btn--ghost" href="#parc">Conheça o PARC <span class="btn__arrow" aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ============================================================
+       CAPÍTULO 2 · PARC
+       ============================================================ -->
+  <section id="parc" aria-label="PARC">
+
+    <div class="chapter chapter--accent reveal">
+      <div class="container chapter__inner">
+        <span class="chapter__num">02</span>
+        <div class="chapter__meta">
+          <span class="chapter__label">O Bairro</span>
+          <h2 class="chapter__title">Um novo bairro para uma nova geração de cidades.</h2>
+        </div>
+      </div>
+    </div>
+
+    <!-- 2.1 HERO/Apresentação do capítulo -->
+    <div class="hero hero--compact">
+      <div class="hero__media">
+        <picture>
+          <source type="image/webp" srcset="img/BAIAP_01-800.webp 800w, img/BAIAP_01.webp 1600w" sizes="100vw">
+          <img src="img/BAIAP_01.jpg" srcset="img/BAIAP_01-800.jpg 800w, img/BAIAP_01.jpg 1600w" sizes="100vw" width="1456" height="840" loading="lazy" data-fallback data-parallax alt="Vista aérea do masterplan do PARC Autódromo.">
+        </picture>
+      </div>
+      <div class="hero__scrim"></div>
+      <div class="container hero__inner">
+        <p class="eyebrow hero__eyebrow reveal">PARC Autódromo</p>
+        <h2 class="hero__title reveal" data-delay="1">Um novo bairro para uma nova geração de cidades.</h2>
+        <p class="hero__sub reveal" data-delay="2">Um desenvolvimento urbano concebido para integrar moradia, trabalho, lazer, natureza e inovação em um único ecossistema.</p>
+        <p class="hero__copy reveal" data-delay="3">O PARC Autódromo representa uma nova forma de pensar o crescimento urbano. Projetado para as próximas décadas, o bairro reúne planejamento, sustentabilidade e diversidade de usos em uma escala sem precedentes na Grande Curitiba.</p>
+      </div>
+    </div>
+
+    <!-- 2.2 APRESENTAÇÃO -->
+    <div class="section">
+      <div class="container grid12 split split--rev">
+        <div class="split__text reveal">
+          <p class="eyebrow">Apresentação</p>
+          <h2 class="block__headline">Apresentamos o maior projeto de desenvolvimento urbano do Paraná.</h2>
+          <p class="block__copy">O PARC nasceu da convicção de que as cidades precisam evoluir para responder aos desafios contemporâneos. Mais do que ocupar um território, o projeto busca criar um ambiente urbano capaz de gerar impacto positivo para moradores, empresas e para toda a região.</p>
+        </div>
+        <div class="split__media reveal" data-delay="1">
+          <figure class="media-frame media-frame--tall" style="max-width:520px;margin-inline:auto;">
+            <picture>
+              <source type="image/webp" srcset="img/Ilustracao_Apresentacao-800.webp 800w, img/Ilustracao_Apresentacao.webp 1036w" sizes="(max-width:860px) 100vw, 45vw">
+              <img src="img/Ilustracao_Apresentacao.jpg" srcset="img/Ilustracao_Apresentacao-800.jpg 800w, img/Ilustracao_Apresentacao.jpg 1036w" sizes="(max-width:860px) 100vw, 45vw" width="1036" height="1176" loading="lazy" data-fallback alt="Ilustração conceitual da apresentação do PARC.">
+            </picture>
+          </figure>
+        </div>
+      </div>
+    </div>
+
+    <!-- 2.3 OS PILARES -->
+    <div class="section section--sand">
+      <div class="container grid12 split">
+        <div class="split__text reveal">
+          <p class="eyebrow">Fundamentos</p>
+          <h2 class="block__headline">Os fundamentos que orientam cada decisão.</h2>
+          <p class="block__copy">Cada elemento do PARC foi pensado para contribuir para uma cidade mais equilibrada, vibrante e preparada para as próximas gerações.</p>
+          <ul class="tags mt-4" aria-label="Pilares do PARC">
+            <li class="tag">Parque</li>
+            <li class="tag">Bem-estar</li>
+            <li class="tag">ESG</li>
+            <li class="tag">Educação</li>
+            <li class="tag">Tecnologia</li>
+            <li class="tag">Gastronomia</li>
+            <li class="tag">Entretenimento</li>
+            <li class="tag">Urbanismo</li>
+            <li class="tag">Moradia</li>
+          </ul>
+        </div>
+        <div class="split__media reveal" data-delay="1">
+          <figure class="media-frame" style="background:transparent;box-shadow:none;">
+            <picture>
+              <source type="image/webp" srcset="img/Grid_pilares-800.webp 800w, img/Grid_pilares.webp 1036w" sizes="(max-width:860px) 100vw, 50vw">
+              <img src="img/Grid_pilares.jpg" srcset="img/Grid_pilares-800.jpg 800w, img/Grid_pilares.jpg 1036w" sizes="(max-width:860px) 100vw, 50vw" width="1036" height="1064" loading="lazy" data-fallback style="aspect-ratio:auto;" alt="Grid visual dos pilares do PARC.">
+            </picture>
+          </figure>
+        </div>
+      </div>
+    </div>
+
+    <!-- 2.4 NOVA CENTRALIDADE (carrossel) -->
+    <div class="section section--ink">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow eyebrow--plain">Nova centralidade</p>
+          <h2 class="block__headline">O futuro crescimento da cidade passa por aqui.</h2>
+          <p class="block__sub">Um novo polo urbano para viver, trabalhar e empreender.</p>
+        </div>
+        <div class="carousel reveal" data-carousel>
+          <div class="carousel__track" data-carousel-track tabindex="0" aria-label="Imagens da nova centralidade">
+            <figure class="carousel__slide"><picture><source type="image/webp" srcset="img/BAIAP_88-800.webp 800w, img/BAIAP_88.webp 1600w" sizes="(max-width:768px) 80vw, 45vw"><img src="img/BAIAP_88.jpg" srcset="img/BAIAP_88-800.jpg 800w, img/BAIAP_88.jpg 1600w" sizes="(max-width:768px) 80vw, 45vw" width="1484" height="812" loading="lazy" data-fallback alt="Render do novo polo urbano do PARC."></picture></figure>
+            <figure class="carousel__slide"><picture><source type="image/webp" srcset="img/BAIAP_84-800.webp 800w, img/BAIAP_84.webp 1600w" sizes="(max-width:768px) 80vw, 45vw"><img src="img/BAIAP_84.jpg" srcset="img/BAIAP_84-800.jpg 800w, img/BAIAP_84.jpg 1600w" sizes="(max-width:768px) 80vw, 45vw" width="1400" height="868" loading="lazy" data-fallback alt="Vista de rua ativa com comércio e convivência."></picture></figure>
+            <figure class="carousel__slide"><picture><source type="image/webp" srcset="img/BAIAP_03-800.webp 800w, img/BAIAP_03.webp 1600w" sizes="(max-width:768px) 80vw, 45vw"><img src="img/BAIAP_03.jpg" srcset="img/BAIAP_03-800.jpg 800w, img/BAIAP_03.jpg 1600w" sizes="(max-width:768px) 80vw, 45vw" width="1400" height="868" loading="lazy" data-fallback alt="Perspectiva do desenvolvimento urbano do PARC."></picture></figure>
+            <figure class="carousel__slide"><picture><source type="image/webp" srcset="img/BAIAP_75-800.webp 800w, img/BAIAP_75.webp 1600w" sizes="(max-width:768px) 80vw, 45vw"><img src="img/BAIAP_75.jpg" srcset="img/BAIAP_75-800.jpg 800w, img/BAIAP_75.jpg 1600w" sizes="(max-width:768px) 80vw, 45vw" width="1344" height="896" loading="lazy" data-fallback alt="Praça e áreas verdes integradas ao bairro."></picture></figure>
+          </div>
+          <div class="carousel__controls">
+            <p class="block__copy" style="margin:0;max-width:52ch;">O PARC foi concebido para criar uma nova centralidade na Grande Curitiba. A combinação entre localização estratégica, infraestrutura planejada e diversidade de usos cria um ambiente capaz de atrair pessoas, negócios e investimentos ao longo dos próximos anos.</p>
+            <div class="carousel__nav">
+              <div class="carousel__dots" data-carousel-dots></div>
+              <button class="carousel__btn" type="button" data-carousel-prev aria-label="Slide anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
+              <button class="carousel__btn" type="button" data-carousel-next aria-label="Próximo slide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 2.5 O MASTERPLAN -->
+    <div class="section">
+      <div class="container grid12 split">
+        <div class="split__text reveal">
+          <p class="eyebrow">Masterplan</p>
+          <h2 class="block__headline">Planejado para evoluir.</h2>
+          <p class="block__copy">Cada elemento do PARC faz parte de uma estratégia urbana ampla e conectada. O projeto prioriza caminhabilidade, mobilidade inteligente, fachadas ativas, integração com áreas verdes e desenvolvimento faseado.</p>
+        </div>
+        <div class="split__media reveal" data-delay="1">
+          <figure class="media-frame media-frame--wide">
+            <picture>
+              <source type="image/webp" srcset="img/Mapa_Masterplan-800.webp 800w, img/Mapa_Masterplan.webp 1600w" sizes="(max-width:860px) 100vw, 55vw">
+              <img src="img/Mapa_Masterplan.jpg" srcset="img/Mapa_Masterplan-800.jpg 800w, img/Mapa_Masterplan.jpg 1600w" sizes="(max-width:860px) 100vw, 55vw" width="1372" height="896" loading="lazy" data-fallback alt="Mapa do masterplan do PARC com distritos e conexões.">
+            </picture>
+          </figure>
+        </div>
+      </div>
+    </div>
+
+    <!-- 2.6 OS DISTRITOS (Galeria Padrão A · painéis expansíveis) -->
+    <div class="section section--sand">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">Os distritos</p>
+          <h2 class="block__headline">Um ecossistema urbano completo.</h2>
+          <p class="block__sub">Diferentes experiências integradas em um único bairro.</p>
+          <p class="block__copy" style="margin-top:1rem;">Parque, Rambla, Hub de Inovação, Comércio e Serviços, Setor Vertical Central e Setor Vertical Residencial trabalham juntos para criar um bairro vivo, ativo e conectado.</p>
+        </div>
+
+        <div class="gallery--panels reveal" role="list" aria-label="Distritos do PARC">
+          <a class="panel" role="listitem" href="#parc" tabindex="0">
+            <img src="img/BAIAP_53-800.jpg" loading="lazy" data-fallback alt="Distrito Parque, com amplas áreas verdes." width="1400" height="840">
+            <span class="panel__caption"><span class="panel__index">01</span><span class="panel__name">Parque</span><span class="panel__desc">Áreas verdes que estruturam a vida do bairro.</span></span>
+          </a>
+          <a class="panel" role="listitem" href="#parc" tabindex="0">
+            <img src="img/BAIAP_58-800.jpg" loading="lazy" data-fallback alt="Rambla gastronômica do PARC." width="1372" height="896">
+            <span class="panel__caption"><span class="panel__index">02</span><span class="panel__name">Rambla</span><span class="panel__desc">Eixo gastronômico e de convivência.</span></span>
+          </a>
+          <a class="panel" role="listitem" href="#parc" tabindex="0">
+            <img src="img/BAIAP_80-800.jpg" loading="lazy" data-fallback alt="Hub de inovação do PARC." width="1372" height="896">
+            <span class="panel__caption"><span class="panel__index">03</span><span class="panel__name">Hub de Inovação</span><span class="panel__desc">Ambiente para empresas e novas ideias.</span></span>
+          </a>
+          <a class="panel" role="listitem" href="#parc" tabindex="0">
+            <img src="img/BAIAP_76-800.jpg" loading="lazy" data-fallback alt="Comércio e serviços do PARC." width="1344" height="896">
+            <span class="panel__caption"><span class="panel__index">04</span><span class="panel__name">Comércio e Serviços</span><span class="panel__desc">Conveniência no dia a dia.</span></span>
+          </a>
+          <a class="panel" role="listitem" href="#parc" tabindex="0">
+            <img src="img/BAIAP_90-800.jpg" loading="lazy" data-fallback alt="Setor vertical central do PARC." width="1372" height="896">
+            <span class="panel__caption"><span class="panel__index">05</span><span class="panel__name">Setor Vertical Central</span><span class="panel__desc">O coração vertical do bairro.</span></span>
+          </a>
+          <a class="panel" role="listitem" href="#parc" tabindex="0">
+            <img src="img/BAIAP_52-800.jpg" loading="lazy" data-fallback alt="Setor vertical residencial do PARC." width="1344" height="896">
+            <span class="panel__caption"><span class="panel__index">06</span><span class="panel__name">Setor Vertical Residencial</span><span class="panel__desc">Morar dentro do ecossistema.</span></span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- 2.7 SUSTENTABILIDADE E ESG (slot de vídeo) -->
+    <div class="section">
+      <div class="container grid12 split split--rev">
+        <div class="split__text reveal">
+          <p class="eyebrow">Sustentabilidade e ESG</p>
+          <h2 class="block__headline">Pensado para as próximas gerações.</h2>
+          <p class="block__sub">Sustentabilidade integrada ao planejamento urbano.</p>
+          <p class="block__copy">O compromisso com a sustentabilidade está presente na gestão dos espaços, na mobilidade, na preservação ambiental e na qualidade da experiência urbana.</p>
+        </div>
+        <div class="split__media reveal" data-delay="1">
+          <!-- TROCAR: slot de vídeo "Cinema Selo LEED". Inserir <source> do mp4 quando disponível. -->
+          <div class="video-slot" data-slot="parc-leed-video">
+            <img src="img/Selo_LEED.jpg" width="560" height="560" loading="lazy" data-fallback alt="Selo LEED — certificação de sustentabilidade." style="aspect-ratio:16/9;object-fit:contain;background:var(--color-ink);padding:2rem;">
+            <div class="video-slot__play"><span class="video-slot__btn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span></div>
+            <span class="video-slot__tag">Vídeo · em breve</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 2.8 JÁ ESTÁ ACONTECENDO + CTA -->
+    <div class="section section--ink">
+      <div class="container grid12 split">
+        <div class="split__text reveal">
+          <p class="eyebrow eyebrow--plain">Já está acontecendo</p>
+          <h2 class="block__headline">Uma visão que ganha forma todos os dias.</h2>
+          <p class="block__sub">O futuro começou a ser construído.</p>
+          <p class="block__copy">O PARC deixou de ser uma promessa para se tornar uma realidade em desenvolvimento.</p>
+          <a class="btn btn--primary mt-4" href="#terrenos">Conheça os Terrenos <span class="btn__arrow" aria-hidden="true">→</span></a>
+        </div>
+        <div class="split__media reveal" data-delay="1">
+          <figure class="media-frame media-frame--wide">
+            <picture>
+              <source type="image/webp" srcset="img/BAIAP_45-800.webp 800w, img/BAIAP_45.webp 1600w" sizes="(max-width:860px) 100vw, 55vw">
+              <img src="img/BAIAP_45.jpg" srcset="img/BAIAP_45-800.jpg 800w, img/BAIAP_45.jpg 1600w" sizes="(max-width:860px) 100vw, 55vw" width="1400" height="868" loading="lazy" data-fallback alt="Obras e desenvolvimento do PARC em andamento.">
+            </picture>
+          </figure>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ============================================================
+       CAPÍTULO 3 · TERRENOS
+       ============================================================ -->
+  <section id="terrenos" aria-label="Terrenos">
+
+    <div class="chapter chapter--blue reveal">
+      <div class="container chapter__inner">
+        <span class="chapter__num">03</span>
+        <div class="chapter__meta">
+          <span class="chapter__label">Terrenos</span>
+          <h2 class="chapter__title">Seu lugar dentro do PARC.</h2>
+        </div>
+      </div>
+    </div>
+
+    <!-- 3.1 HERO -->
+    <div class="hero hero--compact">
+      <div class="hero__media">
+        <picture>
+          <source type="image/webp" srcset="img/BAIAP_96-800.webp 800w, img/BAIAP_96.webp 1600w" sizes="100vw">
+          <img src="img/BAIAP_96.jpg" srcset="img/BAIAP_96-800.jpg 800w, img/BAIAP_96.jpg 1600w" sizes="100vw" width="1400" height="868" loading="lazy" data-fallback data-parallax alt="Vista dos terrenos inseridos no PARC.">
+        </picture>
+      </div>
+      <div class="hero__scrim"></div>
+      <div class="container hero__inner">
+        <p class="eyebrow hero__eyebrow reveal">Terrenos</p>
+        <h2 class="hero__title reveal" data-delay="1">Seu lugar dentro do PARC.</h2>
+        <p class="hero__sub reveal" data-delay="2">Terrenos inseridos em um dos projetos urbanos mais relevantes do Brasil.</p>
+        <p class="hero__copy reveal" data-delay="3">Morar no PARC significa fazer parte de um bairro planejado desde sua origem para oferecer qualidade de vida, conveniência e valorização de longo prazo.</p>
+      </div>
+    </div>
+
+    <!-- 3.2 LOCALIZAÇÃO NO MASTERPLAN -->
+    <div class="section">
+      <div class="container grid12 split split--rev">
+        <div class="split__text reveal">
+          <p class="eyebrow">Localização</p>
+          <h2 class="block__headline">Conectado ao melhor do PARC.</h2>
+          <p class="block__sub">Uma localização estratégica dentro do desenvolvimento.</p>
+          <p class="block__copy">Os terrenos ocupam áreas privilegiadas do projeto, próximas a parques, áreas de convivência, serviços e futuras centralidades urbanas.</p>
+        </div>
+        <div class="split__media reveal" data-delay="1">
+          <figure class="media-frame media-frame--wide">
+            <picture>
+              <source type="image/webp" srcset="img/Site_Map-800.webp 800w, img/Site_Map.webp 1600w" sizes="(max-width:860px) 100vw, 55vw">
+              <img src="img/Site_Map.jpg" srcset="img/Site_Map-800.jpg 800w, img/Site_Map.jpg 1600w" sizes="(max-width:860px) 100vw, 55vw" width="1568" height="644" loading="lazy" data-fallback alt="Mapa de localização dos terrenos no masterplan do PARC.">
+            </picture>
+          </figure>
+        </div>
+      </div>
+    </div>
+
+    <!-- 3.3 DIFERENCIAIS (cards) + CTA -->
+    <div class="section section--sand">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">Diferenciais</p>
+          <h2 class="block__headline">Pensado para gerar valor no presente e no futuro.</h2>
+          <p class="block__sub">Benefícios que vão além da propriedade.</p>
+        </div>
+        <div class="cards">
+          <div class="card reveal">
+            <span class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 21V8l9-5 9 5v13"/><path d="M9 21v-6h6v6"/></svg></span>
+            <h3 class="card__title">Infraestrutura planejada</h3>
+            <p class="card__text">Redes, vias e serviços desenhados desde a origem do bairro.</p>
+          </div>
+          <div class="card reveal" data-delay="1">
+            <span class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 3c4 4 6 7 6 10a6 6 0 0 1-12 0c0-3 2-6 6-10z"/></svg></span>
+            <h3 class="card__title">Integração com áreas verdes</h3>
+            <p class="card__text">Proximidade a parques e à natureza como parte do cotidiano.</p>
+          </div>
+          <div class="card reveal" data-delay="2">
+            <span class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 20h16"/><path d="M6 20V9m6 11V5m6 15v-8"/></svg></span>
+            <h3 class="card__title">Urbanismo qualificado</h3>
+            <p class="card__text">Assinatura de Jaime Lerner em cada decisão de projeto.</p>
+          </div>
+          <div class="card reveal" data-delay="3">
+            <span class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M21 7v5h-5"/></svg></span>
+            <h3 class="card__title">Potencial de valorização</h3>
+            <p class="card__text">Entrar cedo em um ciclo urbano que já validou seu potencial.</p>
+          </div>
+        </div>
+        <div class="mt-4 reveal">
+          <a class="btn btn--primary" href="#b1">Conheça o B1 — NÓS <span class="btn__arrow" aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ============================================================
+       CAPÍTULO 4 · B1 / NÓS  (energia de campanha)
+       ============================================================ -->
+  <section id="b1" aria-label="B1 — NÓS">
+
+    <div class="chapter campaign reveal">
+      <div class="container chapter__inner">
+        <span class="chapter__num">04</span>
+        <div class="chapter__meta">
+          <img class="campaign__logo" src="assets/logos/NOS_Branco.svg" alt="NÓS — assinatura de campanha do B1" width="330" height="198">
+          <h2 class="chapter__title">O primeiro vertical do PARC. <span class="script" style="font-size:1.3em;display:inline-block;">do coletivo ao individual</span></h2>
+        </div>
+      </div>
+    </div>
+
+    <!-- 4.1 HERO -->
+    <div class="hero">
+      <div class="hero__media">
+        <picture>
+          <source type="image/webp" srcset="img/BAIAP_38-800.webp 800w, img/BAIAP_38.webp 1600w" sizes="100vw">
+          <img src="img/BAIAP_38.jpg" srcset="img/BAIAP_38-800.jpg 800w, img/BAIAP_38.jpg 1600w" sizes="100vw" width="1344" height="896" loading="lazy" data-fallback data-parallax alt="Render do B1 integrado ao masterplan do PARC.">
+        </picture>
+      </div>
+      <div class="hero__scrim"></div>
+      <div class="container hero__inner">
+        <p class="eyebrow hero__eyebrow reveal">B1 · O primeiro vertical</p>
+        <h2 class="hero__title reveal" data-delay="1">O primeiro vertical do PARC.</h2>
+        <p class="hero__sub reveal" data-delay="2">O início de uma nova centralidade urbana para a Grande Curitiba.</p>
+        <p class="hero__copy reveal" data-delay="3">O B1 marca o início da verticalização do PARC Autódromo. Mais do que uma torre, ele inaugura uma nova forma de viver, trabalhar e se conectar à cidade. Um projeto mixed-use concebido para integrar residências, serviços, comércio e espaços corporativos dentro do maior desenvolvimento urbano do Paraná. O B1 não representa apenas um lançamento. Representa o começo de um novo distrito.</p>
+      </div>
+    </div>
+
+    <!-- 4.2 O PRIMEIRO CAPÍTULO -->
+    <div class="section">
+      <div class="container grid12 split">
+        <div class="split__text reveal">
+          <p class="eyebrow">O primeiro capítulo</p>
+          <h2 class="block__headline">Antes de ser uma torre, é um marco.</h2>
+          <p class="block__sub">O primeiro movimento que transforma visão em realidade.</p>
+          <p class="block__copy">Grandes bairros planejados não nascem prontos. Eles começam com projetos capazes de transformar visão em percepção, gerar confiança e iniciar a formação da comunidade que dará vida ao lugar.</p>
+        </div>
+        <div class="split__media reveal" data-delay="1">
+          <figure class="media-frame media-frame--tall" style="max-width:480px;margin-inline:auto;">
+            <!-- Provisório: KV de campanha (Vista Fachada pendente) -->
+            <picture>
+              <source type="image/webp" srcset="img/BAIB1_KV13-800.webp 800w, img/BAIB1_KV13.webp 980w" sizes="(max-width:860px) 100vw, 42vw">
+              <img src="img/BAIB1_KV13.jpg" srcset="img/BAIB1_KV13-800.jpg 800w, img/BAIB1_KV13.jpg 980w" sizes="(max-width:860px) 100vw, 42vw" width="980" height="1232" loading="lazy" data-fallback alt="Key visual da campanha do B1.">
+            </picture>
+          </figure>
+        </div>
+      </div>
+    </div>
+
+    <!-- 4.3 NO MELHOR PONTO DO PARC -->
+    <div class="section section--ink">
+      <div class="container grid12 split split--rev">
+        <div class="split__text reveal">
+          <p class="eyebrow eyebrow--plain">No melhor ponto do PARC</p>
+          <h2 class="block__headline">Onde tudo começa.</h2>
+          <p class="block__sub">Posicionado entre o parque, a Rambla e os futuros polos de conveniência.</p>
+          <p class="block__copy">O B1 ocupa uma das localizações mais estratégicas de todo o PARC. Inserido na Rambla gastronômica, próximo ao parque central e conectado aos futuros anchors de conveniência.</p>
+        </div>
+        <div class="split__media reveal" data-delay="1">
+          <figure class="media-frame media-frame--wide">
+            <picture>
+              <source type="image/webp" srcset="img/BAIAP_90-800.webp 800w, img/BAIAP_90.webp 1600w" sizes="(max-width:860px) 100vw, 55vw">
+              <img src="img/BAIAP_90.jpg" srcset="img/BAIAP_90-800.jpg 800w, img/BAIAP_90.jpg 1600w" sizes="(max-width:860px) 100vw, 55vw" width="1372" height="896" loading="lazy" data-fallback alt="Vista aérea da localização do B1 no PARC.">
+            </picture>
+          </figure>
+        </div>
+      </div>
+    </div>
+
+    <!-- 4.4 TRÊS CAMADAS. UM BAIRRO VIVO. (carrossel) -->
+    <div class="section">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">Três camadas. Um bairro vivo.</p>
+          <h2 class="block__headline">Um projeto desenhado para funcionar como cidade.</h2>
+          <p class="block__sub">Moradia, trabalho e conveniência conectados em um único ecossistema.</p>
+        </div>
+        <div class="carousel reveal" data-carousel>
+          <div class="carousel__track" data-carousel-track tabindex="0" aria-label="Camadas do B1">
+            <figure class="carousel__slide"><picture><source type="image/webp" srcset="img/BaiP1_SOUNOS_1-800.webp 800w, img/BaiP1_SOUNOS_1.webp 1456w" sizes="(max-width:768px) 80vw, 45vw"><img src="img/BaiP1_SOUNOS_1.jpg" srcset="img/BaiP1_SOUNOS_1-800.jpg 800w, img/BaiP1_SOUNOS_1.jpg 1456w" sizes="(max-width:768px) 80vw, 45vw" width="1456" height="840" loading="lazy" data-fallback alt="Térreo ativo do B1."></picture></figure>
+            <figure class="carousel__slide"><picture><source type="image/webp" srcset="img/BaiP1_SOUNOS_05-800.webp 800w, img/BaiP1_SOUNOS_05.webp 1456w" sizes="(max-width:768px) 80vw, 45vw"><img src="img/BaiP1_SOUNOS_05.jpg" srcset="img/BaiP1_SOUNOS_05-800.jpg 800w, img/BaiP1_SOUNOS_05.jpg 1456w" sizes="(max-width:768px) 80vw, 45vw" width="1456" height="840" loading="lazy" data-fallback alt="Espaços corporativos do B1."></picture></figure>
+            <figure class="carousel__slide"><picture><source type="image/webp" srcset="img/BaiP1_SOUNOS_07-800.webp 800w, img/BaiP1_SOUNOS_07.webp 1456w" sizes="(max-width:768px) 80vw, 45vw"><img src="img/BaiP1_SOUNOS_07.jpg" srcset="img/BaiP1_SOUNOS_07-800.jpg 800w, img/BaiP1_SOUNOS_07.jpg 1456w" sizes="(max-width:768px) 80vw, 45vw" width="1456" height="840" loading="lazy" data-fallback alt="Residências do B1."></picture></figure>
+            <figure class="carousel__slide"><picture><source type="image/webp" srcset="img/BaiP1_SOUNOS_09-800.webp 800w, img/BaiP1_SOUNOS_09.webp 1456w" sizes="(max-width:768px) 80vw, 45vw"><img src="img/BaiP1_SOUNOS_09.jpg" srcset="img/BaiP1_SOUNOS_09-800.jpg 800w, img/BaiP1_SOUNOS_09.jpg 1456w" sizes="(max-width:768px) 80vw, 45vw" width="1456" height="840" loading="lazy" data-fallback alt="Convivência no B1."></picture></figure>
+          </div>
+          <div class="carousel__controls">
+            <p class="block__copy" style="margin:0;max-width:52ch;">O B1 foi estruturado para gerar vitalidade urbana desde o primeiro dia. Térreo ativo, espaços corporativos e residências trabalham juntos para criar um ambiente vivo e conectado.</p>
+            <div class="carousel__nav">
+              <div class="carousel__dots" data-carousel-dots></div>
+              <button class="carousel__btn" type="button" data-carousel-prev aria-label="Slide anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
+              <button class="carousel__btn" type="button" data-carousel-next aria-label="Próximo slide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 4.5 O ESTILO DE VIDA PARC (grade fade-in) -->
+    <div class="section section--sand">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">O estilo de vida PARC</p>
+          <h2 class="block__headline">Menos deslocamento. Mais vida.</h2>
+          <p class="block__sub">Um cotidiano desenhado para acontecer perto de casa.</p>
+          <p class="block__copy" style="margin-top:1rem;">Café pela manhã. Trabalho durante o dia. Exercício ao ar livre. Jantar na Rambla. Tudo conectado por uma mesma lógica urbana.</p>
+        </div>
+        <div class="gallery--grid" aria-label="Estilo de vida no PARC">
+          <figure class="tile reveal"><picture><source type="image/webp" srcset="img/BAIAP_76-800.webp 800w, img/BAIAP_76.webp 1600w" sizes="(max-width:768px) 100vw, (max-width:1024px) 50vw, 33vw"><img src="img/BAIAP_76.jpg" srcset="img/BAIAP_76-800.jpg 800w, img/BAIAP_76.jpg 1600w" sizes="(max-width:768px) 100vw, (max-width:1024px) 50vw, 33vw" width="1344" height="896" loading="lazy" data-fallback alt="Rambla gastronômica do PARC."></picture></figure>
+          <figure class="tile reveal" data-delay="1"><picture><source type="image/webp" srcset="img/BaiP1_SOUNOS_07-800.webp 800w, img/BaiP1_SOUNOS_07.webp 1456w" sizes="(max-width:768px) 100vw, (max-width:1024px) 50vw, 33vw"><img src="img/BaiP1_SOUNOS_07.jpg" srcset="img/BaiP1_SOUNOS_07-800.jpg 800w, img/BaiP1_SOUNOS_07.jpg 1456w" sizes="(max-width:768px) 100vw, (max-width:1024px) 50vw, 33vw" width="1456" height="840" loading="lazy" data-fallback alt="Momento de convivência no B1."></picture></figure>
+          <figure class="tile reveal" data-delay="2"><picture><source type="image/webp" srcset="img/CRIANCAS_IA-800.webp 800w, img/CRIANCAS_IA.webp 1600w" sizes="(max-width:768px) 100vw, (max-width:1024px) 50vw, 33vw"><img src="img/CRIANCAS_IA.jpg" srcset="img/CRIANCAS_IA-800.jpg 800w, img/CRIANCAS_IA.jpg 1600w" sizes="(max-width:768px) 100vw, (max-width:1024px) 50vw, 33vw" width="1456" height="840" loading="lazy" data-fallback alt="Crianças em área verde próxima ao B1."></picture></figure>
+        </div>
+      </div>
+    </div>
+
+    <!-- 4.6 OPORTUNIDADE DE ENTRAR CEDO (gráfico conceitual SVG) -->
+    <div class="section section--ink">
+      <div class="container grid12 split">
+        <div class="split__text reveal">
+          <p class="eyebrow eyebrow--plain">Entrar cedo</p>
+          <h2 class="block__headline">Os melhores ciclos começam antes da consolidação.</h2>
+          <p class="block__sub">Uma oportunidade de participar da construção de um novo eixo urbano.</p>
+          <p class="block__copy">O valor do B1 não está apenas na arquitetura. Está na oportunidade de participar desde o início da construção de um bairro que já validou seu potencial junto ao mercado.</p>
+        </div>
+        <div class="split__media reveal" data-delay="1">
+          <div class="value-chart" role="img" aria-label="Gráfico conceitual: valorização crescente ao longo das fases do desenvolvimento, com o B1 no início do ciclo.">
+            <svg viewBox="0 0 520 340" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="vgrad" x1="0" y1="1" x2="1" y2="0">
+                  <stop offset="0" stop-color="#FF672D" stop-opacity="0.05"/>
+                  <stop offset="1" stop-color="#FF672D" stop-opacity="0.35"/>
+                </linearGradient>
+              </defs>
+              <line x1="40" y1="300" x2="500" y2="300" stroke="rgba(255,255,255,0.25)"/>
+              <line x1="40" y1="40" x2="40" y2="300" stroke="rgba(255,255,255,0.25)"/>
+              <path d="M40 300 Q 180 285 260 210 T 500 60 L500 300 Z" fill="url(#vgrad)"/>
+              <path d="M40 300 Q 180 285 260 210 T 500 60" fill="none" stroke="#FF672D" stroke-width="3" stroke-linecap="round"/>
+              <circle cx="70" cy="288" r="8" fill="#FF672D"/>
+              <text x="70" y="325" fill="rgba(255,255,255,0.8)" font-size="13" text-anchor="middle" font-family="Neue Haas, sans-serif">B1 · agora</text>
+              <text x="270" y="325" fill="rgba(255,255,255,0.55)" font-size="13" text-anchor="middle" font-family="Neue Haas, sans-serif">Consolidação</text>
+              <text x="470" y="325" fill="rgba(255,255,255,0.55)" font-size="13" text-anchor="middle" font-family="Neue Haas, sans-serif">Maturidade</text>
+              <text x="24" y="60" fill="rgba(255,255,255,0.55)" font-size="13" text-anchor="middle" transform="rotate(-90 24 60)" font-family="Neue Haas, sans-serif">Valor</text>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 4.7 O PRODUTO (galeria KVs + lista) -->
+    <div class="section">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">O produto</p>
+          <h2 class="block__headline">Compacto por escolha. Premium por natureza.</h2>
+          <p class="block__sub">Unidades concebidas para uma nova geração de morar e investir.</p>
+          <p class="block__copy" style="margin-top:1rem;">Apartamentos inteligentes, eficientes e integrados a um ecossistema urbano que amplia a experiência de morar para muito além da metragem privada.</p>
+        </div>
+        <div class="gallery--grid" aria-label="Plantas e interiores do B1">
+          <figure class="tile reveal"><picture><source type="image/webp" srcset="img/BAIB1_KV04-800.webp 800w, img/BAIB1_KV04.webp 980w" sizes="(max-width:768px) 100vw, (max-width:1024px) 50vw, 33vw"><img src="img/BAIB1_KV04.jpg" srcset="img/BAIB1_KV04-800.jpg 800w, img/BAIB1_KV04.jpg 980w" sizes="(max-width:768px) 100vw, (max-width:1024px) 50vw, 33vw" width="980" height="1232" loading="lazy" data-fallback alt="Interior conceitual do B1."></picture></figure>
+          <figure class="tile reveal" data-delay="1"><picture><source type="image/webp" srcset="img/BAIB1_KV05-800.webp 800w, img/BAIB1_KV05.webp 980w" sizes="(max-width:768px) 100vw, (max-width:1024px) 50vw, 33vw"><img src="img/BAIB1_KV05.jpg" srcset="img/BAIB1_KV05-800.jpg 800w, img/BAIB1_KV05.jpg 980w" sizes="(max-width:768px) 100vw, (max-width:1024px) 50vw, 33vw" width="980" height="1232" loading="lazy" data-fallback alt="Detalhe de campanha do B1."></picture></figure>
+          <figure class="tile reveal" data-delay="2"><picture><source type="image/webp" srcset="img/BAIB1_KV06-800.webp 800w, img/BAIB1_KV06.webp 980w" sizes="(max-width:768px) 100vw, (max-width:1024px) 50vw, 33vw"><img src="img/BAIB1_KV06.jpg" srcset="img/BAIB1_KV06-800.jpg 800w, img/BAIB1_KV06.jpg 980w" sizes="(max-width:768px) 100vw, (max-width:1024px) 50vw, 33vw" width="980" height="1232" loading="lazy" data-fallback alt="Ambiente do B1."></picture></figure>
+          <figure class="tile reveal"><picture><source type="image/webp" srcset="img/BAIB1_KV07-800.webp 800w, img/BAIB1_KV07.webp 980w" sizes="(max-width:768px) 100vw, (max-width:1024px) 50vw, 33vw"><img src="img/BAIB1_KV07.jpg" srcset="img/BAIB1_KV07-800.jpg 800w, img/BAIB1_KV07.jpg 980w" sizes="(max-width:768px) 100vw, (max-width:1024px) 50vw, 33vw" width="980" height="1232" loading="lazy" data-fallback alt="Estilo de vida no B1."></picture></figure>
+        </div>
+        <ul class="feature-list mt-4 reveal" aria-label="Destaques do produto B1">
+          <li>Studios</li>
+          <li>Apartamentos de 1 dormitório</li>
+          <li>Apartamentos de 2 dormitórios</li>
+          <li>Varandas em todas as unidades</li>
+          <li>Coworking</li>
+          <li>Rooftop</li>
+          <li>Piscina</li>
+          <li>Áreas compartilhadas</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- 4.8 CTA FINAL -->
+    <div class="hero hero--compact">
+      <div class="hero__media">
+        <picture>
+          <source type="image/webp" srcset="img/BAIAP_76-800.webp 800w, img/BAIAP_76.webp 1600w" sizes="100vw">
+          <img src="img/BAIAP_76.jpg" srcset="img/BAIAP_76-800.jpg 800w, img/BAIAP_76.jpg 1600w" sizes="100vw" width="1344" height="896" loading="lazy" data-fallback data-parallax alt="Vista do B1 no PARC — render.">
+        </picture>
+      </div>
+      <div class="hero__scrim"></div>
+      <div class="container hero__inner">
+        <p class="eyebrow hero__eyebrow reveal">B1 — NÓS</p>
+        <h2 class="hero__title reveal" data-delay="1">Seja parte do primeiro capítulo.</h2>
+        <p class="hero__sub reveal" data-delay="2">Conheça o projeto que inaugura uma nova forma de viver a Grande Curitiba.</p>
+        <p class="hero__copy reveal" data-delay="3">O B1 é mais do que o primeiro edifício do PARC. É o primeiro passo de uma visão urbana que já começou a transformar a região.</p>
+        <div class="hero__cta reveal" data-delay="3">
+          <a class="btn btn--primary" href="#contato">Fale com a BAIRRU <span class="btn__arrow" aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ============================================================
+       CAPÍTULO 5 · BAIRRU
+       ============================================================ -->
+  <section id="bairru" aria-label="BAIRRU">
+
+    <div class="chapter reveal">
+      <div class="container chapter__inner">
+        <span class="chapter__num">05</span>
+        <div class="chapter__meta">
+          <span class="chapter__label">A incorporadora</span>
+          <h2 class="chapter__title">A força por trás do PARC.</h2>
+        </div>
+      </div>
+    </div>
+
+    <!-- 5.1 HERO (slot de vídeo institucional) -->
+    <div class="section">
+      <div class="container grid12 split">
+        <div class="split__text reveal">
+          <span class="footer__logo-bairru" style="margin-bottom:1.5rem;">
+            <svg viewBox="0 0 90.25 15" width="120" xmlns="http://www.w3.org/2000/svg" aria-label="BAIRRU"><path d="M90.25.26v7.41c0,5.15-3.25,7.32-7.22,7.32s-7.18-2.17-7.18-7.32V.26h14.39ZM9.32,12.45H2.68V2.79h6.02c1.18,0,2.04.38,2.04,1.66s-.85,1.69-2.04,1.69h-3.75v2.57h4.36c1.69,0,2.59.42,2.59,1.88s-.98,1.87-2.58,1.87h0ZM12.09,7c.92-.44,1.51-1.47,1.48-2.59C13.57,1.08,11.64.26,8.7.26H0v14.74h9.32c3.86,0,5.43-1.26,5.43-4.41.05-1.78-1.09-3.32-2.66-3.59M24.26,0l-8.76,15h2.99l.91-1.6,4.85-8.59,2.63,4.68h-2.62v2.55h4.09l1.67,2.96h2.99L24.26,0ZM69.18,9.54c2.18-.79,3.25-2.62,3.25-4.43,0-2.27-1.48-4.83-4.88-4.83h-9v14.72h2.68V2.79h5.7c1.98,0,2.71,1.08,2.71,2.3s-.73,2.3-2.71,2.3h-3.42v2.53h2.8l3.23,5.07h3.08l-3.44-5.46h0ZM51.87,9.54c2.19-.79,3.25-2.62,3.25-4.43,0-2.27-1.48-4.83-4.87-4.83h-9.01v14.72h2.67V2.79h5.7c1.98,0,2.71,1.08,2.71,2.3s-.73,2.3-2.71,2.3h-3.41v2.53s2.81,0,2.81,0l3.23,5.07h3.08l-3.45-5.46ZM35.13.26h2.68v14.74h-2.68V.26Z"/></svg>
+          </span>
+          <h2 class="block__headline">Uma empresa dedicada a transformar visão urbana em realidade.</h2>
+          <p class="block__copy">A BAIRRU desenvolve projetos que combinam planejamento urbano, sustentabilidade e impacto econômico para criar cidades mais humanas e preparadas para o futuro.</p>
+        </div>
+        <div class="split__media reveal" data-delay="1">
+          <!-- TROCAR: slot de vídeo institucional. Inserir <source> do mp4 quando disponível. -->
+          <div class="video-slot" data-slot="bairru-institucional-video">
+            <picture>
+              <source type="image/webp" srcset="img/BAIAP_86-800.webp 800w, img/BAIAP_86.webp 1600w" sizes="(max-width:860px) 100vw, 55vw">
+              <img src="img/BAIAP_86.jpg" srcset="img/BAIAP_86-800.jpg 800w, img/BAIAP_86.jpg 1600w" sizes="(max-width:860px) 100vw, 55vw" width="1288" height="952" loading="lazy" data-fallback alt="Poster do vídeo institucional da BAIRRU.">
+            </picture>
+            <div class="video-slot__play"><span class="video-slot__btn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span></div>
+            <span class="video-slot__tag">Institucional · em breve</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 5.2 NOSSA VISÃO (manifesto sobre textura) -->
+    <div class="section" style="padding:0;">
+      <div style="position:relative;overflow:hidden;">
+        <picture>
+          <source type="image/webp" srcset="img/BAIB1_Texture1-800.webp 800w, img/BAIB1_Texture1.webp 896w" sizes="100vw">
+          <img src="img/BAIB1_Texture1.jpg" srcset="img/BAIB1_Texture1-800.jpg 800w, img/BAIB1_Texture1.jpg 896w" sizes="100vw" width="896" height="1344" loading="lazy" data-fallback alt="" aria-hidden="true" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;">
+        </picture>
+        <div style="position:absolute;inset:0;background:rgba(29,30,28,0.62);"></div>
+        <div class="container" style="position:relative;padding-block:clamp(5rem,12vw,10rem);color:var(--color-paper);">
+          <div class="reveal" style="max-width:22ch;">
+            <p class="eyebrow eyebrow--plain" style="color:var(--color-paper);opacity:.85;">Nossa visão</p>
+            <h2 class="block__headline" style="font-size:var(--fs-h1);margin-top:1rem;">Planejar o futuro. Construir o presente.</h2>
+            <p class="block__copy" style="color:rgba(255,255,255,.82);max-width:52ch;margin-top:1.5rem;">Acreditamos que cidades melhores nascem de decisões tomadas com visão de longo prazo, responsabilidade e capacidade de execução.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 5.3 O PARC COMO EXPRESSÃO DESSA VISÃO -->
+    <div class="section section--sand">
+      <div class="container grid12 split split--rev">
+        <div class="split__text reveal">
+          <p class="eyebrow">Expressão</p>
+          <h2 class="block__headline">Quando a visão encontra escala.</h2>
+          <p class="block__copy">O projeto sintetiza os princípios que orientam a atuação da empresa: planejamento, sustentabilidade, inovação e compromisso com a cidade.</p>
+        </div>
+        <div class="split__media reveal" data-delay="1">
+          <figure class="media-frame media-frame--wide">
+            <picture>
+              <source type="image/webp" srcset="img/BAIAP_53-800.webp 800w, img/BAIAP_53.webp 1600w" sizes="(max-width:860px) 100vw, 55vw">
+              <img src="img/BAIAP_53.jpg" srcset="img/BAIAP_53-800.jpg 800w, img/BAIAP_53.jpg 1600w" sizes="(max-width:860px) 100vw, 55vw" width="1400" height="840" loading="lazy" data-fallback alt="Detalhe do PARC como expressão da visão da BAIRRU.">
+            </picture>
+          </figure>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ============================================================
+       CASAS · placeholder "Em breve" (conteúdo a indicar)
+       ============================================================ -->
+  <section id="casas" aria-label="Casas">
+    <div class="section section--tight">
+      <div class="container">
+        <div class="soon reveal">
+          <span class="soon__badge">Em breve</span>
+          <h2 class="soon__title">Casas no PARC</h2>
+          <p class="soon__text">Estamos preparando este capítulo. Em breve, você conhecerá as opções de casas dentro do bairro planejado do PARC.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CAPÍTULO 6 · CONTATO
+       ============================================================ -->
+  <section id="contato" aria-label="Contato">
+
+    <div class="chapter chapter--accent reveal">
+      <div class="container chapter__inner">
+        <span class="chapter__num">06</span>
+        <div class="chapter__meta">
+          <span class="chapter__label">Contato</span>
+          <h2 class="chapter__title">Vamos conversar.</h2>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="container grid12 split">
+        <div class="split__text reveal">
+          <p class="eyebrow">Fale com a BAIRRU</p>
+          <h2 class="block__headline">Vamos conversar.</h2>
+          <p class="block__copy">Entre em contato para obter informações sobre terrenos, B1, futuras fases do desenvolvimento, oportunidades de investimento ou parcerias estratégicas.</p>
+          <figure class="media-frame media-frame--wide mt-4">
+            <picture>
+              <source type="image/webp" srcset="img/BAIAP_53-800.webp 800w, img/BAIAP_53.webp 1600w" sizes="(max-width:860px) 100vw, 40vw">
+              <img src="img/BAIAP_53.jpg" srcset="img/BAIAP_53-800.jpg 800w, img/BAIAP_53.jpg 1600w" sizes="(max-width:860px) 100vw, 40vw" width="1400" height="840" loading="lazy" data-fallback alt="Vista do PARC — convite ao contato.">
+            </picture>
+          </figure>
+        </div>
+        <div class="split__media reveal" data-delay="1">
+          <!-- Front-end apenas. TROCAR: plugar serviço de e-mail / form do WordPress no endpoint abaixo. -->
+          <form id="contato-form" class="form" novalidate data-form-endpoint="/api/contato">
+            <div class="form__row">
+              <div class="field">
+                <label for="f-nome">Nome</label>
+                <input id="f-nome" name="nome" type="text" required autocomplete="name" placeholder="Seu nome">
+              </div>
+              <div class="field">
+                <label for="f-email">E-mail</label>
+                <input id="f-email" name="email" type="email" required autocomplete="email" placeholder="voce@email.com">
+              </div>
+            </div>
+            <div class="form__row">
+              <div class="field">
+                <label for="f-tel">Telefone</label>
+                <input id="f-tel" name="telefone" type="tel" autocomplete="tel" placeholder="(41) 90000-0000">
+              </div>
+              <div class="field">
+                <label for="f-interesse">Interesse</label>
+                <select id="f-interesse" name="interesse" required>
+                  <option value="" selected disabled>Selecione</option>
+                  <option value="terrenos">Terrenos</option>
+                  <option value="b1">B1</option>
+                  <option value="investimento">Investimento</option>
+                  <option value="parcerias">Parcerias</option>
+                </select>
+              </div>
+            </div>
+            <div class="field">
+              <label for="f-msg">Mensagem</label>
+              <textarea id="f-msg" name="mensagem" placeholder="Como podemos ajudar?"></textarea>
+            </div>
+            <p class="form__status" role="status" aria-live="polite"></p>
+            <button class="btn btn--primary" type="submit">Enviar mensagem <span class="btn__arrow" aria-hidden="true">→</span></button>
+          </form>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  </main>
+
+  <!-- ============================================================
+       RODAPÉ
+       ============================================================ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__logos">
+          <span class="footer__logo-parc">
+            <svg viewBox="0 0 210.1 40" xmlns="http://www.w3.org/2000/svg" aria-label="PARC"><path d="M4.09,24.66v15.34H0S0,0,0,0h31.19c8.64,0,11.93,3.92,11.93,9.66v5.34c0,5.74-3.3,9.66-11.93,9.66H4.09ZM39.03,9.66c0-4.37-2.95-6.42-9.66-6.42H4.09s0,18.18,0,18.18h25.28c6.7,0,9.66-2.05,9.66-6.36v-5.4Z"/><path d="M97.95,40L74.82,4.26l-23.41,35.74h-4.49S73.35,0,73.35,0h2.95s26.25,40,26.25,40h-4.6Z"/><path d="M152.37,40l-10.28-18.01h-25.06s0,18.01,0,18.01h-4.09s0-40,0-40h32.33c8.64,0,11.93,3.92,11.93,9.66v2.67c0,6.02-3.86,9.43-10.8,9.6l10.34,18.07h-4.38ZM153.11,9.66c0-3.92-2.27-6.42-7.84-6.42h-28.24s0,15.51,0,15.51h28.24c5.57,0,7.84-2.5,7.84-6.36v-2.73Z"/><path d="M191.37,40c-19.6,0-24.27-9.94-24.27-20C167.1,10.23,171.58,0,191.37,0h18.73v3.24h-18.73c-17.22,0-20.63,9.54-20.63,16.68,0,6.85,3.4,16.84,20.63,16.84h18.73v3.24h-18.73Z"/></svg>
+          </span>
+          <span class="footer__logo-bairru">
+            Uma realização
+            <svg viewBox="0 0 90.25 15" xmlns="http://www.w3.org/2000/svg" aria-label="BAIRRU"><path d="M90.25.26v7.41c0,5.15-3.25,7.32-7.22,7.32s-7.18-2.17-7.18-7.32V.26h14.39ZM9.32,12.45H2.68V2.79h6.02c1.18,0,2.04.38,2.04,1.66s-.85,1.69-2.04,1.69h-3.75v2.57h4.36c1.69,0,2.59.42,2.59,1.88s-.98,1.87-2.58,1.87h0ZM12.09,7c.92-.44,1.51-1.47,1.48-2.59C13.57,1.08,11.64.26,8.7.26H0v14.74h9.32c3.86,0,5.43-1.26,5.43-4.41.05-1.78-1.09-3.32-2.66-3.59M24.26,0l-8.76,15h2.99l.91-1.6,4.85-8.59,2.63,4.68h-2.62v2.55h4.09l1.67,2.96h2.99L24.26,0ZM69.18,9.54c2.18-.79,3.25-2.62,3.25-4.43,0-2.27-1.48-4.83-4.88-4.83h-9v14.72h2.68V2.79h5.7c1.98,0,2.71,1.08,2.71,2.3s-.73,2.3-2.71,2.3h-3.42v2.53h2.8l3.23,5.07h3.08l-3.44-5.46h0ZM51.87,9.54c2.19-.79,3.25-2.62,3.25-4.43,0-2.27-1.48-4.83-4.87-4.83h-9.01v14.72h2.67V2.79h5.7c1.98,0,2.71,1.08,2.71,2.3s-.73,2.3-2.71,2.3h-3.41v2.53s2.81,0,2.81,0l3.23,5.07h3.08l-3.45-5.46ZM35.13.26h2.68v14.74h-2.68V.26Z"/></svg>
+          </span>
+        </div>
+        <nav class="footer__col" aria-label="Rodapé — navegação">
+          <h4>Navegação</h4>
+          <a href="#home">Home</a>
+          <a href="#parc">PARC</a>
+          <a href="#terrenos">Terrenos</a>
+          <a href="#casas">Casas</a>
+          <a href="#b1">B1 — NÓS</a>
+          <a href="#bairru">BAIRRU</a>
+          <a href="#contato">Contato</a>
+        </nav>
+        <div class="footer__col">
+          <h4>Contato</h4>
+          <a href="#contato">Fale conosco</a>
+          <a href="#" aria-label="Instagram (em breve)">Instagram</a>
+          <a href="#" aria-label="LinkedIn (em breve)">LinkedIn</a>
+          <p style="font-size:var(--fs-small);opacity:.6;margin-top:1rem;max-width:28ch;">Grande Curitiba · Paraná · Brasil</p>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© <span id="year">2025</span> BAIRRU · PARC Autódromo. Todos os direitos reservados.</span>
+        <span>Imagens meramente ilustrativas. Projeto sujeito a alterações.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
